@@ -1,1 +1,1 @@
-Welcome to the VirtualRepresentationFramework wiki!
+This is the wiki for the virtual representation framework. In this wiki are five articles that explain how to setup and use this framework. The last two chapters are a bit more sophisticated because they are depending on the local circumstances that may differ. The first three chapters should be applicable for all users and shall give you a quick overview over the framework.
